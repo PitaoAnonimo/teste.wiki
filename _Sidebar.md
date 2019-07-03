@@ -1,6 +1,6 @@
 **WIKI**
 
-* [Home] (https://github.com/PitaoAnonimo/teste/wiki)
+* [Home](https://github.com/PitaoAnonimo/teste/wiki)
 
-** Test2 **
+**Test2**
 * [item 1]
